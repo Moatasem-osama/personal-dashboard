@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Moatasem | Frontend Developer</title>
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         HEADER
+    ========================= -->
+
+    <header>
+
+        <nav>
+
+            <!-- Logo -->
+
+            <div class="left-side">
+
+                <img
+                    src="images/moatsem-web.jpg"
+                    alt="Moatasem Logo"
+                >
+
+            </div>
+
+
+            <!-- Navigation -->
+
+            <div class="middle-side">
+
+                <ul>
+
+                    <li>
+                        <a href="#profile">
+                            Profile
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#statistics">
+                            Statistics
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#skills">
+                            Skills
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#edit">
+                            Edit
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+
+
+            <!-- Theme Button -->
+
+            <button
+                class="theme-button"
+                id="themeButton"
+                aria-label="Toggle theme"
+            >
+
+                <i class="fa-solid fa-moon"></i>
+
+            </button>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- =========================
+         PROFILE
+    ========================= -->
+
+    <section id="profile">
+
+        <div class="left-side">
+
+            <h1>
+                Hi, I'm
+                <span id="nameWillBeUpdated">Moatasem</span>
+            </h1>
+
+            <p id="bioWillBeUpdated">
+                I'm a Frontend Developer who loves building
+                modern, responsive and user-friendly websites.
+                I enjoy turning ideas into real digital experiences.
+            </p>
+
+
+            <div class="profile-buttons">
+
+                <a
+                    href="#skills"
+                    class="btn primary-btn"
+                >
+                    View My Skills
+                </a>
+
+                <a
+                    href="#statistics"
+                    class="btn secondary-btn"
+                >
+                    My Statistics
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="right-side">
+
+            <picture>
+
+                <img
+                    src="images/moatasem.png"
+                    alt="Moatasem wearing a blue suit"
+                >
+
+            </picture>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         STATISTICS
+    ========================= -->
+
+    <section id="statistics">
+
+        <h2 class="section-title">
+            My Statistics
+        </h2>
+
+
+        <div class="statistics-container">
+
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-code"></i>
+
+                <h3>20+</h3>
+
+                <p>
+                    Projects
+                </p>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-laptop-code"></i>
+
+                <h3>3+</h3>
+
+                <p>
+                    Years Learning
+                </p>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-users"></i>
+
+                <h3>10+</h3>
+
+                <p>
+                    Clients
+                </p>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-award"></i>
+
+                <h3 id="certificatesCount">30+</h3>
+
+                <p>
+                    Certificates
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+    <section id="skills">
+        <h2 class="section-title">
+            My Skills
+        </h2>
+        <div class="cards">
+            <div class="card">
+                <h2>HTML</h2>
+                <img src="images/html-logo.webp" alt="html logo">
+
+            </div>
+            <div class="card">
+                <h2>CSS</h2>
+                <img src="images/css-logo.webp" alt="css">
+            </div>
+            <div class="card">
+                <h2>JS</h2>
+                <img src="images/javascript-logo.webp" alt="js">
+            </div>
+        </div>
+    </section>
+    <section id="edit">
+        <h2 class="section-title">
+            Edit Profile
+        </h2>
+        <form>
+            <label for="name">Update the name</label>
+            <input type="text" name="name" id="name">
+
+            <label for="bio">Update Bio</label>
+            <textarea name="bio" id="bio" maxlength="150"></textarea>
+            <p id="bioCounter">Characters: 0 / 150</p>
+            <div class="group">
+                <button id="submitEdition" class="submit-edition">Save</button>
+                <button type="button" id="resetTheDashboard" class="reset-the-dashboard">Reset the dashboard</button>
+            </div>
+        </form>
+    </section>
+    <div class="notification">
+        <i class="fa-regular fa-bell"></i>
+        Notification
+        <span class="success">Success</span>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
